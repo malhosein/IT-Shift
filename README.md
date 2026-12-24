@@ -12,8 +12,6 @@ A bilingual, interactive IT support training simulator that puts you inside a fi
 
 **14 Service Desk Cases** · **4 Technical Labs** · **English & Arabic** · **Browser-Based**
 
-[![Step into your IT Shift](media/slides/00-introduction.png)](media/slides/00-introduction.png)
-
 </div>
 
 ---
