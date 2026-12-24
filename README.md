@@ -256,7 +256,7 @@ The following official and technical references are useful for studying the conc
 ## 👤 Developer
 
 **Mohamed Al-Hosein**  
-IT Support Specialist | CCNA®,SCE Certified
+IT Support Specialist | CCNA® Certified | SCE Accredited
 
 Focus areas: IT Support · Networking · IT Infrastructure
 
