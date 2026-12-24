@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT Shift — Project Demo</title>
+  <meta name="description" content="Watch a 54-second walkthrough of the IT Shift virtual IT support workstation.">
+  <style>
+    :root { color-scheme: dark; --muted: #adbed5; --mint: #70eac2; --border: #334e66; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(ellipse at top right, #142444, #0b1525 64%); color: #eef5ff; min-height: 100vh; font-family: Arial, sans-serif; }
+    main { width: min(1120px, 100% - 40px); margin: 0 auto; padding: 42px 0 36px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { text-decoration: none; color: #eef5ff; font-weight: 800; letter-spacing: .04em; }
+    .brand span { color: var(--mint); }
+    .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover, .credit a:hover { color: var(--mint); }
+    h1 { font-size: clamp(32px, 5vw, 54px); margin: 34px 0 12px; letter-spacing: -.04em; }
+    p { color: var(--muted); line-height: 1.6; margin: 0 0 22px; }
+    video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #08111f; border: 1px solid var(--border); border-radius: 15px; box-shadow: 0 12px 36px #0004; }
+    .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
+    .primary, .secondary { display: inline-flex; align-items: center; padding: 13px 20px; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: bold; }
+    .primary { background: var(--mint); color: #0e2b32; }
+    .secondary { color: #e4edf8; border: 1px solid var(--border); }
+    .primary:hover { background: #9af3d6; }
+    .secondary:hover { border-color: var(--mint); }
+    .credit { margin-top: 26px; font-size: 13px; }
+    .credit a { color: var(--muted); }
+    a:focus-visible, video:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="../">IT<span> SHIFT</span></a>
+      <a class="back" href="https://github.com/malhosein/it-shift">Back to GitHub ↗</a>
+    </header>
+    <h1>Project Demo</h1>
+    <p>Experience a day in IT support. Arabic narration with English subtitles · 54 seconds.</p>
+    <video controls playsinline preload="metadata" poster="it-shift-demo-cover.jpg" aria-label="IT Shift project demonstration video">
+      <source src="it-shift-demo.mp4" type="video/mp4">
+      <a href="it-shift-demo.mp4">Open the MP4 video</a>
+    </video>
+    <div class="actions">
+      <a class="primary" href="../">Launch the live simulator</a>
+      <a class="secondary" href="it-shift-demo.mp4" download>Download video</a>
+    </div>
+    <p class="credit">Designed &amp; developed by Mohamed Al-Hosein · IT Support Specialist | CCNA® Certified<br>Arabic voiceover: Noor, generated with <a href="https://elevenlabs.io/">ElevenLabs</a>.</p>
+  </main>
+</body>
+</html>

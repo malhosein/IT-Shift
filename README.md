@@ -28,8 +28,23 @@ The project focuses on the workflow, reasoning, communication, and technical fun
 
 > **Training environment:** All employees, company systems, devices, messages, and commands are simulated. The project does not connect to real corporate systems.
 
+---
+
+## 🎬 Project Demo
+
+Take a 54-second tour of IT Shift — from the virtual workstation and incoming support requests to incident troubleshooting, resolution, technical labs, and the bilingual experience.
+
+[![Watch the IT Shift project walkthrough](media/it-shift-demo-cover.jpg)](https://malhosein.github.io/it-shift/media/)
+
+[▶ **Watch the video walkthrough**](https://malhosein.github.io/it-shift/media/) · [🚀 **Launch the interactive simulator**](https://malhosein.github.io/it-shift/)
+
+Arabic narration with English subtitles · Full HD (1080p) · [MP4 video file](media/it-shift-demo.mp4)
+
+*Arabic voiceover: Noor, generated with [ElevenLabs](https://elevenlabs.io/).*
+
 ## 🧭 Explore the Project
 
+- [🎬 Project Demo](#-project-demo)
 - [🚀 Live Demo](https://malhosein.github.io/it-shift/)
 - [👨‍💻 The IT Support Journey](#-the-it-support-journey)
 - [🛠️ Interactive Workspace](#-interactive-workspace)
@@ -162,6 +177,7 @@ it-shift/
 ├── style.css                # Main workspace styling
 ├── .nojekyll                # Static GitHub Pages configuration
 ├── README.md                # Project documentation
+├── media/                   # Project video, cover, and playback page
 ├── labs/
 │   ├── index.html           # Technical lab interface
 │   ├── app.js               # Lab interaction and progress logic
