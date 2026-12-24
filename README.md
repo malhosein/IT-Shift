@@ -12,6 +12,8 @@ A bilingual, interactive IT support training simulator that puts you inside a fi
 
 **14 Service Desk Cases** · **4 Technical Labs** · **English & Arabic** · **Browser-Based**
 
+[![Step into your IT Shift](media/slides/00-introduction.png)](media/slides/00-introduction.png)
+
 </div>
 
 ---
@@ -39,6 +41,8 @@ Take a 54-second tour of IT Shift — from the virtual workstation and incoming 
 [▶ **Watch the video walkthrough**](https://malhosein.github.io/it-shift/media/) · [🚀 **Launch the interactive simulator**](https://malhosein.github.io/it-shift/)
 
 Arabic narration with English subtitles · Full HD (1080p) · [MP4 video file](media/it-shift-demo.mp4)
+
+*Original walkthrough slides appear throughout this README. Select a preview to view it at full resolution (1920 × 1080).*
 
 
 ## 🧭 Explore the Project
@@ -79,6 +83,17 @@ flowchart LR
     F --> G[Expert feedback]
 ```
 
+### A shift from start to finish
+
+| Start your shift — virtual workstation | Service desk — incoming support cases |
+| :---: | :---: |
+| [![Start your shift — virtual workstation](media/slides/01-virtual-workstation.png)](media/slides/01-virtual-workstation.png) | [![Service desk — incoming support cases](media/slides/02-service-desk-queue.png)](media/slides/02-service-desk-queue.png) |
+
+| Document the resolution | Review your score |
+| :---: | :---: |
+| [![Document the resolution](media/slides/09-document-resolution.png)](media/slides/09-document-resolution.png) | [![Review your score](media/slides/10-review-performance.png)](media/slides/10-review-performance.png) |
+
+
 ## 🛠️ Interactive Workspace
 
 | Application | Purpose |
@@ -92,6 +107,17 @@ flowchart LR
 | 📝 **Shift Notes** | Record troubleshooting notes and handover details locally. |
 
 The desktop supports multiple application windows, automatic incoming tickets, notifications, a shift restart option, and locally saved progress. English is the default interface language, with an Arabic right-to-left mode available.
+
+### Communication and diagnostic tools
+
+| Connect with coworkers | Ask questions and investigate |
+| :---: | :---: |
+| [![Connect with coworkers](media/slides/03-team-chat.png)](media/slides/03-team-chat.png) | [![Ask questions and investigate](media/slides/04-contextual-replies.png)](media/slides/04-contextual-replies.png) |
+
+| Explore IT commands | English and Arabic experience |
+| :---: | :---: |
+| [![Explore IT commands](media/slides/14-virtual-terminal.png)](media/slides/14-virtual-terminal.png) | [![English and Arabic experience](media/slides/15-arabic-workspace.png)](media/slides/15-arabic-workspace.png) |
+
 
 ---
 
@@ -116,6 +142,17 @@ The service desk contains **14 training cases**: four interactive device workben
 | INC-4113 | Lobby camera offline in NVR | CCTV & networking |
 | INC-4114 | Meeting microphone not detected | Collaboration support |
 
+### Example walkthrough — INC-4101: monitor displays no signal
+
+| Diagnose the incident | Inspect hardware and connections |
+| :---: | :---: |
+| [![Diagnose the incident](media/slides/05-diagnose-incident.png)](media/slides/05-diagnose-incident.png) | [![Inspect hardware and connections](media/slides/06-inspect-hardware.png)](media/slides/06-inspect-hardware.png) |
+
+| Apply the fix | Verify the result |
+| :---: | :---: |
+| [![Apply the fix](media/slides/07-apply-fix.png)](media/slides/07-apply-fix.png) | [![Verify the result](media/slides/08-verify-result.png)](media/slides/08-verify-result.png) |
+
+
 ## 🧪 Technical Labs
 
 Four additional hands-on simulations reinforce core IT support skills independently of the ticket queue.
@@ -126,6 +163,15 @@ Four additional hands-on simulations reinforce core IT support skills independen
 | 🌐 **DNS Troubleshooting** | Use simulated Windows command-line tools to investigate name-resolution issues. |
 | 🖥️ **Hardware Lab** | Select compatible DDR4 memory, install it in the correct virtual slot, and test the workstation. |
 | 🛡️ **Security Awareness** | Examine a suspicious email, identify phishing indicators, and choose a safe response. |
+
+### Hands-on lab preview
+
+[![Four interactive technical labs](media/slides/11-technical-labs.png)](media/slides/11-technical-labs.png)
+
+| Practice network operations | Hands-on switch and patch-panel practice |
+| :---: | :---: |
+| [![Practice network operations](media/slides/12-network-operations.png)](media/slides/12-network-operations.png) | [![Hands-on switch and patch-panel practice](media/slides/13-network-patching.png)](media/slides/13-network-patching.png) |
+
 
 ## 🎯 Learning Objectives
 
@@ -177,6 +223,7 @@ it-shift/
 ├── .nojekyll                # Static GitHub Pages configuration
 ├── README.md                # Project documentation
 ├── media/                   # Project video, cover, and playback page
+│   └── slides/              # 17 original walkthrough images (Full HD)
 ├── labs/
 │   ├── index.html           # Technical lab interface
 │   ├── app.js               # Lab interaction and progress logic
@@ -279,6 +326,8 @@ A Computer Engineer and IT Support Specialist with hands-on experience in IT inf
 I combine engineering knowledge with practical problem-solving skills, with a strong commitment to network reliability, operational efficiency, infrastructure security, and continuous professional development.
 
 [🌐 Portfolio](https://malhosein.github.io/portfolio) · [💻 GitHub Profile](https://github.com/malhosein) · [🚀 IT Shift Live Demo](https://malhosein.github.io/it-shift/)
+
+[![Try IT Shift — developer and live simulator](media/slides/16-try-it-shift.png)](media/slides/16-try-it-shift.png)
 
 ## 💬 Feedback
 
