@@ -8,7 +8,7 @@
 
 A bilingual, interactive IT support training simulator that puts you inside a fictional corporate IT department — from your first incoming service request to your final incident resolution.
 
-[🚀 Launch the Live Simulator](https://malhosein.github.io/it-shift/) · [💻 View Source Code](https://github.com/malhosein/it-shift) · [🌐 Developer Portfolio](https://malhosein.github.io/portfolio)
+[🚀 Launch the Live Simulator](https://malhosein.github.io/it-shift/) · [🌐 Developer Portfolio](https://malhosein.github.io/portfolio)
 
 **14 Service Desk Cases** · **4 Technical Labs** · **English & Arabic** · **Browser-Based**
 
