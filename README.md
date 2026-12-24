@@ -256,9 +256,12 @@ The following official and technical references are useful for studying the conc
 ## 👤 Developer
 
 **Mohamed Al-Hosein**  
-IT Support Specialist | CCNA® Certified | SCE Accredited
 
-Focus areas: IT Support · Networking · IT Infrastructure
+IT Support Specialist | CCNA® Certified | SCE-Accredited Computer Engineer
+
+A Computer Engineer and IT Support Specialist with hands-on experience in IT infrastructure, network operations, technical support, and system troubleshooting. My professional focus is on designing, implementing, securing, and maintaining reliable IT environments.
+
+I combine engineering knowledge with practical problem-solving skills, with a strong commitment to network reliability, operational efficiency, infrastructure security, and continuous professional development.
 
 [🌐 Portfolio](https://malhosein.github.io/portfolio) · [💻 GitHub Profile](https://github.com/malhosein) · [🚀 IT Shift Live Demo](https://malhosein.github.io/it-shift/)
 
