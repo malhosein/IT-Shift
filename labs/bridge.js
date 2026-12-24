@@ -1,0 +1,9 @@
+if(window.parent!==window){
+ document.documentElement.classList.add("embedded");
+ window.addEventListener("message",e=>{
+  if(e.origin!==location.origin||e.source!==parent||!e.data)return;
+  if(e.data.type==="workspace-language"){locale=e.data.lang==="ar"?"ar":"en";try{localStorage.setItem("itshift-language",locale)}catch{}localize()}
+  if(e.data.type==="workspace-lab"&&missions.some(x=>x.id===e.data.key))start(e.data.key);
+ });
+ parent.postMessage({type:"workspace-ready",app:"labs"},location.origin);
+}
