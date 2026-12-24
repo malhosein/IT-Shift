@@ -40,7 +40,6 @@ Take a 54-second tour of IT Shift — from the virtual workstation and incoming 
 
 Arabic narration with English subtitles · Full HD (1080p) · [MP4 video file](media/it-shift-demo.mp4)
 
-*Arabic voiceover: Noor, generated with [ElevenLabs](https://elevenlabs.io/).*
 
 ## 🧭 Explore the Project
 
