@@ -24,6 +24,12 @@
     .secondary { color: #e4edf8; border: 1px solid var(--border); }
     .primary:hover { background: #9af3d6; }
     .secondary:hover { border-color: var(--mint); }
+    .language-switch { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
+    .language-switch button { border: 1px solid var(--border); color: #e4edf8; background: #14233a; border-radius: 8px; padding: 10px 18px; font: bold 15px Arial, sans-serif; cursor: pointer; }
+    .language-switch button[aria-pressed="true"] { background: var(--mint); color: #0e2b32; border-color: var(--mint); }
+    .language-switch button:disabled { cursor: wait; opacity: .65; }
+    .language-switch button:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+    .language-label { color: var(--muted); font-size: 14px; margin: 0 0 0 6px; }
     .credit { margin-top: 26px; font-size: 13px; }
     .credit a { color: var(--muted); }
     a:focus-visible, video:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
@@ -36,15 +42,84 @@
       <a class="back" href="https://github.com/malhosein/it-shift">Back to GitHub ↗</a>
     </header>
     <h1>Project Demo</h1>
-    <p>Experience a day in IT support. Arabic narration with English subtitles · 54 seconds.</p>
-    <video controls playsinline preload="metadata" poster="it-shift-demo-cover.jpg" aria-label="IT Shift project demonstration video">
+    <p>Experience a day in IT support. Choose your narration language · 54 seconds.</p>
+    <div class="language-switch" role="group" aria-label="Narration language">
+      <button type="button" data-language="ar" lang="ar" aria-pressed="true">العربية</button>
+      <button type="button" data-language="en" lang="en" aria-pressed="false">English</button>
+      <span class="language-label" id="language-label" aria-live="polite">Arabic narration · English subtitles</span>
+    </div>
+    <video id="demo" controls controlslist="nodownload" playsinline preload="metadata" poster="it-shift-demo-cover.jpg" aria-label="IT Shift project demonstration video">
       <source src="it-shift-demo.mp4" type="video/mp4">
       <a href="it-shift-demo.mp4">Open the MP4 video</a>
     </video>
- <div class="actions">
+    <div class="actions">
       <a class="primary" href="../">Launch the live simulator</a>
     </div>
     <p class="credit">Designed &amp; developed by Eng.Mohamed Al-Hosein · IT Support Specialist | CCNA® Certified</p>
   </main>
+  <script>
+    (() => {
+      const video = document.getElementById('demo');
+      const label = document.getElementById('language-label');
+      const buttons = [...document.querySelectorAll('[data-language]')];
+      const versions = {
+        ar: { file: 'it-shift-demo.mp4', label: 'Arabic narration · English subtitles' },
+        en: { file: 'it-shift-demo-en.mp4', label: 'English narration · Arabic subtitles' }
+      };
+      let active = 'ar';
+      let switching = false;
+      function updateButtons() {
+        buttons.forEach(button => {
+          button.setAttribute('aria-pressed', String(button.dataset.language === active));
+          button.disabled = switching;
+        });
+      }
+      function switchLanguage(language) {
+        if (switching || language === active) return;
+        const previous = active;
+        const time = video.currentTime || 0;
+        const wasPlaying = !video.paused && !video.ended;
+        const rate = video.playbackRate;
+        switching = true;
+        label.textContent = 'Loading…';
+        updateButtons();
+        video.pause();
+        function cleanup() {
+          video.removeEventListener('loadedmetadata', loaded);
+          video.removeEventListener('error', failed);
+        }
+        function loaded() {
+          cleanup();
+          active = language;
+          video.currentTime = Math.min(time, video.duration || time);
+          video.playbackRate = rate;
+          video.setAttribute('aria-label', 'IT Shift project demonstration — ' + versions[active].label);
+          label.textContent = versions[active].label;
+          switching = false;
+          updateButtons();
+          if (wasPlaying) video.play().catch(() => {});
+        }
+        function failed() {
+          cleanup();
+          active = previous;
+          video.src = versions[previous].file;
+          video.addEventListener('loadedmetadata', () => {
+            video.currentTime = Math.min(time, video.duration || time);
+            video.playbackRate = rate;
+            if (wasPlaying) video.play().catch(() => {});
+          }, { once: true });
+          video.load();
+          label.textContent = 'Unable to load the selected version. Please try again.';
+          switching = false;
+          updateButtons();
+        }
+        video.addEventListener('loadedmetadata', loaded);
+        video.addEventListener('error', failed);
+        video.src = versions[language].file;
+        video.load();
+      }
+      buttons.forEach(button => button.addEventListener('click', () => switchLanguage(button.dataset.language)));
+    })();
+  </script>
 </body>
 </html>
