@@ -1,125 +1,182 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ar">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IT Shift — Project Demo</title>
-  <meta name="description" content="Watch a 54-second walkthrough of the IT Shift virtual IT support workstation.">
-  <style>
-    :root { color-scheme: dark; --muted: #adbed5; --mint: #70eac2; --border: #334e66; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: radial-gradient(ellipse at top right, #142444, #0b1525 64%); color: #eef5ff; min-height: 100vh; font-family: Arial, sans-serif; }
-    main { width: min(1120px, 100% - 40px); margin: 0 auto; padding: 42px 0 36px; }
-    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-    .brand { text-decoration: none; color: #eef5ff; font-weight: 800; letter-spacing: .04em; }
-    .brand span { color: var(--mint); }
-    .back { color: var(--muted); text-decoration: none; font-size: 14px; }
-    .back:hover, .credit a:hover { color: var(--mint); }
-    h1 { font-size: clamp(32px, 5vw, 54px); margin: 34px 0 12px; letter-spacing: -.04em; }
-    p { color: var(--muted); line-height: 1.6; margin: 0 0 22px; }
-    video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #08111f; border: 1px solid var(--border); border-radius: 15px; box-shadow: 0 12px 36px #0004; }
-    .actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 24px; }
-    .primary, .secondary { display: inline-flex; align-items: center; padding: 13px 20px; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: bold; }
-    .primary { background: var(--mint); color: #0e2b32; }
-    .secondary { color: #e4edf8; border: 1px solid var(--border); }
-    .primary:hover { background: #9af3d6; }
-    .secondary:hover { border-color: var(--mint); }
-    .language-switch { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 14px; }
-    .language-switch button { border: 1px solid var(--border); color: #e4edf8; background: #14233a; border-radius: 8px; padding: 10px 18px; font: bold 15px Arial, sans-serif; cursor: pointer; }
-    .language-switch button[aria-pressed="true"] { background: var(--mint); color: #0e2b32; border-color: var(--mint); }
-    .language-switch button:disabled { cursor: wait; opacity: .65; }
-    .language-switch button:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
-    .language-label { color: var(--muted); font-size: 14px; margin: 0 0 0 6px; }
-    .credit { margin-top: 26px; font-size: 13px; }
-    .credit a { color: var(--muted); }
-    a:focus-visible, video:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>IT Shift — Project Demo</title>
+<meta name="description" content="Explore the bilingual IT Shift project walkthrough, with two audio languages, translated subtitles and interactive chapters.">
+<style>
+:root{color-scheme:dark;--bg:#0b1525;--surface:#111f32;--line:#32485f;--text:#eff6ff;--muted:#b2c3d9;--mint:#83edc9;--blue:#b3c8ff;--gap:clamp(8px,1.35dvh,15px);--pad:clamp(10px,2vw,24px)}
+*{box-sizing:border-box}html,body{margin:0;min-width:0;background:var(--bg)}body{background:radial-gradient(ellipse at 85% -10%,#1c355a 0,transparent 53%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.35}
+a{color:inherit;text-decoration:none}button,select{font:inherit;color:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible,video:focus-visible{outline:2px solid var(--mint);outline-offset:3px}button:disabled{cursor:wait;opacity:.7}[hidden]{display:none!important}
+.shell{width:min(1500px,100%);height:100vh;height:100dvh;min-height:360px;margin:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:var(--gap);padding:var(--pad);padding:max(var(--pad),env(safe-area-inset-top)) max(var(--pad),env(safe-area-inset-right)) max(var(--pad),env(safe-area-inset-bottom)) max(var(--pad),env(safe-area-inset-left))}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding-bottom:9px;min-width:0}
+.brand{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:800;letter-spacing:.03em;white-space:nowrap}.brandmark{height:32px;width:32px;border-radius:9px;display:grid;place-items:center;background:var(--mint);color:#12373b;font-size:23px;flex:none}.brand span:last-child span{color:var(--mint)}
+.navlink,.action{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:38px;color:var(--muted);font-size:12px;white-space:nowrap}.navlink:hover,.action:hover{border-color:var(--mint);color:var(--mint)}
+main{min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:var(--gap)}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:12px;min-width:0}.intro>div{min-width:0}.intro h1{font-size:clamp(24px,2.5vw,37px);line-height:1.2;letter-spacing:-.025em;margin:0 0 4px}.intro[dir=rtl] h1{letter-spacing:normal;line-height:1.35}.intro p{color:var(--muted);font-size:13px;margin:0}.quality{flex:none;color:var(--mint);border:1px solid #3b665e;background:#193b3b;border-radius:28px;padding:6px 10px;font-size:11px;font-weight:700;white-space:nowrap}
+.workspace{min-height:0;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,254px);gap:12px}
+.player,.chapters{background:var(--surface);border:1px solid var(--line);border-radius:15px;min-width:0;min-height:0}
+.player{display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}
+.player-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 13px;min-width:0}.language-info{min-width:0;color:var(--muted);font-size:12px;line-height:1.35}.language-info strong{display:block;color:var(--text);font-size:14px;margin-bottom:2px}
+.language-toggle{display:inline-grid;grid-template-columns:1fr 1fr;gap:3px;padding:3px;border:1px solid var(--line);border-radius:10px;background:#0a1527;flex:none}
+.lang{border:0;background:transparent;color:var(--muted);padding:7px 14px;min-height:40px;border-radius:7px;font-size:13px;font-weight:750;white-space:nowrap}.lang[aria-pressed=true]{background:var(--mint);color:#0c3034}.lang[aria-pressed=false]:hover{background:#1e3450;color:white}
+.video-wrap{position:relative;display:grid;place-items:center;min-width:0;min-height:0;overflow:hidden;background:#070e19;isolation:isolate}
+.video-wrap video{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:contain;background:#070e19}
+.play-overlay{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:clamp(54px,6vw,87px);aspect-ratio:1;border:1.5px solid #ffffff92;border-radius:50%;background:#0716269e;box-shadow:0 8px 25px #0005;transition:background .16s}.play-overlay:hover{background:#234865d9}.play-overlay .triangle{width:0;height:0;margin-inline-start:5px;border-top:12px solid transparent;border-bottom:12px solid transparent;border-left:19px solid #fff}
+.player-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 13px;min-height:34px;color:var(--muted);font-size:12px}.status{display:flex;align-items:center;gap:7px;min-width:0}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--mint);flex:none}.status[data-error=true]{color:#ffcec7}.status[data-error=true] .status-dot{background:#ffaea2}.duration{white-space:nowrap;font-variant-numeric:tabular-nums;flex:none}
+.chapters{display:grid;grid-template-rows:auto minmax(0,1fr);gap:8px;padding:12px 10px}.chapters h2{font-size:15px;line-height:1.3;margin:0 5px}.chapter-list{min-height:0;display:grid;grid-template-rows:repeat(8,minmax(0,1fr));gap:3px}
+.chapter{background:none;border:1px solid transparent;border-radius:8px;display:flex;align-items:center;gap:8px;text-align:start;min-width:0;min-height:0;padding:5px 8px}.chapter:hover{background:#1d3451}.chapter.active{background:#1d3b44;border-color:#44736b;color:#d4ffe9}.time{font-size:11px;font-weight:750;font-variant-numeric:tabular-nums;color:var(--blue);flex:none;min-width:30px}.chapter.active .time{color:var(--mint)}.chapter-name{font-size:12px;line-height:1.25;font-weight:650;overflow-wrap:anywhere}
+.chapter-select{display:none;width:100%;min-width:0;max-width:100%;border:1px solid var(--line);background:#0a1527;border-radius:8px;color:var(--text);padding:10px 8px;font-size:13px}
+.projectbar{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;border-top:1px solid var(--line);padding-top:8px;min-width:0}.author{font-weight:750;font-size:13px}.author-meta{font-size:11px;color:var(--muted)}.actions{display:flex;gap:7px;flex:none}.action{min-height:36px;padding:7px 12px;color:var(--text);font-weight:650}.action.primary{background:var(--mint);color:#12373b;border-color:var(--mint)}.action.primary:hover{background:#a7f5da;color:#12373b}.noscript{font-size:12px}
+@media(max-width:1050px),(max-height:650px){.chapter-list{display:none}.chapter-select{display:block}.chapters{align-self:start;align-content:start;grid-template-rows:auto auto;gap:8px}}
+@media(max-width:1100px) and (orientation:portrait){
+ .workspace{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:10px}
+ .chapters{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto;align-items:center;align-self:stretch;padding:9px 10px}.chapters h2{font-size:13px;margin:0;white-space:nowrap}.chapter-list{display:none}.chapter-select{display:block}
+ .player{align-self:stretch}
+}
+@media(max-width:1100px) and (orientation:portrait) and (min-height:700px){
+ .workspace{grid-template-rows:auto auto;align-content:center}.player{grid-template-rows:auto auto auto}.video-wrap{aspect-ratio:16/9;max-height:46dvh}
+}
+@media(max-width:620px){
+ .shell{--pad:10px;--gap:8px}.topbar{padding-bottom:7px}.brandmark{width:28px;height:28px;font-size:20px}.brand{font-size:14px}.navlink{min-height:32px;padding:5px 8px;font-size:11px}
+ .intro{gap:7px}.intro h1{font-size:clamp(19px,5vw,26px);margin:0}.intro p{display:none}.quality{font-size:10px;padding:5px 7px}
+ .player-head{padding:7px 9px;gap:5px}.language-info{font-size:10px}.language-info strong{font-size:11px}.lang{padding:6px 10px;min-height:40px;font-size:12px}
+ .player-footer{font-size:11px;padding:6px 9px;min-height:30px}.chapter-select{padding:8px;font-size:12px}
+ .projectbar{flex-direction:column;align-items:stretch;gap:8px;padding-top:7px}.author{text-align:center;font-size:12px}.author-meta{text-align:center;font-size:10px}.actions{display:grid;grid-template-columns:1fr 1fr}.action{font-size:11px;min-height:39px;padding:6px}
+}
+@media(max-width:370px){.quality{display:none}.lang{padding:6px 7px}.chapter-select{font-size:11px}.chapters{gap:5px;padding:7px}.chapters h2{font-size:12px}}
+@media(orientation:landscape) and (max-height:520px){
+ .shell{--pad:7px;--gap:5px;min-height:250px}.topbar{padding-bottom:4px}.brandmark{height:25px;width:25px;font-size:19px}.brand{font-size:12px}.navlink{min-height:28px;padding:4px 7px;font-size:11px}
+ .intro p,.quality{display:none}.intro h1{font-size:18px;margin:0}.workspace{gap:8px;grid-template-columns:minmax(0,1fr) minmax(156px,24%)}
+ .player-head{padding:4px 8px}.language-info{font-size:10px}.language-info strong{font-size:11px;margin-bottom:0}.lang{min-height:32px;padding:4px 10px;font-size:11px}.player-footer{min-height:26px;padding:4px 8px;font-size:10px}.chapters{padding:8px}.chapters h2{font-size:12px}.chapter-select{font-size:11px;padding:8px 4px}
+ .projectbar{flex-direction:row;align-items:center;padding-top:4px}.author{font-size:11px;text-align:start}.author-meta{display:none}.actions{display:flex;gap:5px}.action{min-height:29px;padding:4px 8px;font-size:10px}.play-overlay{width:52px}
+}
+@media(orientation:landscape) and (max-height:310px){.intro{display:none}main{grid-template-rows:minmax(0,1fr)}}
+@media(max-width:320px) and (orientation:portrait) and (max-height:410px){.shell{min-height:410px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-  <main>
-    <header>
-      <a class="brand" href="../">IT<span> SHIFT</span></a>
-      <a class="back" href="https://github.com/malhosein/it-shift">Back to GitHub ↗</a>
-    </header>
-    <h1>Project Demo</h1>
-    <p>Experience a day in IT support. Choose your narration language · 54 seconds.</p>
-    <div class="language-switch" role="group" aria-label="Narration language">
-      <button type="button" data-language="ar" lang="ar" aria-pressed="true">العربية</button>
-      <button type="button" data-language="en" lang="en" aria-pressed="false">English</button>
-      <span class="language-label" id="language-label" aria-live="polite">Arabic narration · English subtitles</span>
+<div class="shell">
+<header class="topbar">
+ <a class="brand" href="../" aria-label="IT Shift virtual workstation"><span class="brandmark" aria-hidden="true">⌘</span><span>IT <span>SHIFT</span></span></a>
+ <a class="navlink" href="https://github.com/malhosein/it-shift">GitHub ↗</a>
+</header>
+<main>
+ <div class="intro" id="intro" dir="rtl"><div><h1 id="title">IT Shift — محطة العمل الافتراضية</h1><p id="description">عِش تجربة يوم عمل في الدعم التقني، من استقبال الطلب إلى حل المشكلة وتوثيقها.</p></div><span class="quality" id="quality" dir="auto">Full HD · 54 ثانية</span></div>
+ <div class="workspace">
+  <section class="player" id="player" aria-label="فيديو المشروع">
+   <div class="player-head">
+    <div class="language-info" id="language-info" dir="rtl"><strong id="select-label">لغة الصوت والترجمة</strong><div id="details">صوت عربي · ترجمة إنجليزية</div></div>
+    <div class="language-toggle" id="toggle" role="group" aria-label="لغة الصوت">
+     <button type="button" class="lang" data-lang="ar" lang="ar" aria-pressed="true">العربية</button><button type="button" class="lang" data-lang="en" lang="en" aria-pressed="false">English</button>
     </div>
-    <video id="demo" controls controlslist="nodownload" playsinline preload="metadata" poster="it-shift-demo-cover.jpg" aria-label="IT Shift project demonstration video">
-      <source src="it-shift-demo.mp4" type="video/mp4">
-      <a href="it-shift-demo.mp4">Open the MP4 video</a>
-    </video>
-    <div class="actions">
-      <a class="primary" href="../">Launch the live simulator</a>
-    </div>
-    <p class="credit">Designed &amp; developed by Eng.Mohamed Al-Hosein · IT Support Specialist | CCNA® Certified</p>
-  </main>
-  <script>
-    (() => {
-      const video = document.getElementById('demo');
-      const label = document.getElementById('language-label');
-      const buttons = [...document.querySelectorAll('[data-language]')];
-      const versions = {
-        ar: { file: 'it-shift-demo.mp4', label: 'Arabic narration · English subtitles' },
-        en: { file: 'it-shift-demo-en.mp4', label: 'English narration · Arabic subtitles' }
-      };
-      let active = 'ar';
-      let switching = false;
-      function updateButtons() {
-        buttons.forEach(button => {
-          button.setAttribute('aria-pressed', String(button.dataset.language === active));
-          button.disabled = switching;
-        });
-      }
-      function switchLanguage(language) {
-        if (switching || language === active) return;
-        const previous = active;
-        const time = video.currentTime || 0;
-        const wasPlaying = !video.paused && !video.ended;
-        const rate = video.playbackRate;
-        switching = true;
-        label.textContent = 'Loading…';
-        updateButtons();
-        video.pause();
-        function cleanup() {
-          video.removeEventListener('loadedmetadata', loaded);
-          video.removeEventListener('error', failed);
-        }
-        function loaded() {
-          cleanup();
-          active = language;
-          video.currentTime = Math.min(time, video.duration || time);
-          video.playbackRate = rate;
-          video.setAttribute('aria-label', 'IT Shift project demonstration — ' + versions[active].label);
-          label.textContent = versions[active].label;
-          switching = false;
-          updateButtons();
-          if (wasPlaying) video.play().catch(() => {});
-        }
-        function failed() {
-          cleanup();
-          active = previous;
-          video.src = versions[previous].file;
-          video.addEventListener('loadedmetadata', () => {
-            video.currentTime = Math.min(time, video.duration || time);
-            video.playbackRate = rate;
-            if (wasPlaying) video.play().catch(() => {});
-          }, { once: true });
-          video.load();
-          label.textContent = 'Unable to load the selected version. Please try again.';
-          switching = false;
-          updateButtons();
-        }
-        video.addEventListener('loadedmetadata', loaded);
-        video.addEventListener('error', failed);
-        video.src = versions[language].file;
-        video.load();
-      }
-      buttons.forEach(button => button.addEventListener('click', () => switchLanguage(button.dataset.language)));
-    })();
-  </script>
+   </div>
+   <div class="video-wrap" id="video-wrap">
+    <video id="demo" controls controlslist="nodownload" playsinline preload="metadata" poster="slides/00-introduction.png" aria-label="فيديو شرح مشروع IT Shift">Your browser does not support this video.</video>
+    <button class="play-overlay" id="play-overlay" type="button" aria-label="تشغيل الفيديو"><span class="triangle" aria-hidden="true"></span></button>
+   </div>
+   <div class="player-footer" id="player-footer" dir="rtl"><div class="status" id="status" role="status" aria-live="polite"><span class="status-dot"></span><span id="status-text">جاهز للتشغيل</span></div><span class="duration" dir="ltr">1080p · 0:54</span></div>
+   <noscript><p class="noscript"><a href="it-shift-demo.mp4">Arabic video</a> · <a href="it-shift-demo-en.mp4">English video</a></p></noscript>
+  </section>
+  <aside class="chapters" id="chapters" dir="rtl"><h2 id="chapters-title">فصول الفيديو</h2><div class="chapter-list" id="chapter-list"></div><select class="chapter-select" id="chapter-select" aria-labelledby="chapters-title"></select></aside>
+ </div>
+</main>
+<footer class="projectbar">
+ <div><div class="author" dir="ltr">Eng.Mohamed Al-Hosein</div><div class="author-meta" dir="ltr">IT Support Specialist · CCNA® Certified</div></div>
+ <div class="actions"><a class="action primary" id="simulator" href="../">ابدأ التجربة</a><a class="action" id="portfolio" href="https://malhosein.github.io/portfolio/">الملف الشخصي</a></div>
+</footer>
+</div>
+<script>
+(() => {
+  "use strict";
+  const versions={ar:"it-shift-demo.mp4",en:"it-shift-demo-en.mp4"};
+  const times=[0,4.1,10.15,16.22,22.92,31.55,40.66,44.49];
+  const i18n={
+    ar:{title:"IT Shift — محطة العمل الافتراضية",description:"عِش تجربة يوم عمل في الدعم التقني، من استقبال الطلب إلى حل المشكلة وتوثيقها.",quality:"Full HD · 54 ثانية",selection:"لغة الصوت والترجمة",details:"صوت عربي · ترجمة إنجليزية",ready:"جاهز للتشغيل",loading:"جارٍ تبديل اللغة…",playing:"قيد التشغيل",paused:"متوقف مؤقتًا",error:"تعذّر تحميل الفيديو. حاول مجددًا.",retry:"تعذّر تشغيل الفيديو. اضغط للتشغيل.",play:"تشغيل الفيديو",chapters:"فصول الفيديو",simulator:"ابدأ التجربة",portfolio:"الملف الشخصي",player:"فيديو المشروع",labels:["مقدمة المشروع","محطة العمل والتذاكر","التواصل مع الموظفين","تشخيص المشكلة","التحقق والحل والتوثيق","المختبرات التقنية","العربية والإنجليزية","استكشف المشروع"]},
+    en:{title:"IT Shift — Virtual Workstation",description:"Experience a day in IT support, from incoming requests to verified and documented solutions.",quality:"Full HD · 54 seconds",selection:"Audio & captions",details:"English audio · Arabic subtitles",ready:"Ready to play",loading:"Switching narration…",playing:"Playing",paused:"Paused",error:"Unable to load this video. Try again.",retry:"Press play to resume.",play:"Play video",chapters:"Video chapters",simulator:"Launch simulator",portfolio:"Portfolio",player:"Project video",labels:["Project introduction","Workstation & tickets","Employee communication","Diagnose the issue","Verify, resolve & document","Technical labs","English & Arabic","Explore the project"]}
+  };
+  const $=id=>document.getElementById(id);
+  const v=$("demo"), overlay=$("play-overlay"), status=$("status"), statusText=$("status-text"), select=$("chapter-select"), list=$("chapter-list");
+  const buttons=[...document.querySelectorAll(".lang")];
+  let lang=new URLSearchParams(location.search).get("lang")==="en"?"en":"ar", switching=false, chapterButtons=[], failed=false, wantedTime=null;
+  const fmt=t=>Math.floor(t/60)+":"+String(Math.floor(t%60)).padStart(2,"0");
+  function setStatus(kind){
+    status.dataset.error=String(kind==="error"); statusText.textContent=i18n[lang][kind];
+  }
+  function updateOverlay(){overlay.hidden=switching||(!v.paused&&!v.ended); overlay.setAttribute("aria-label",i18n[lang].play);}
+  function activeChapter(t=v.currentTime||0){
+    let index=0; times.forEach((time,i)=>{if(t>=time-.06)index=i;});
+    select.value=String(index);
+    chapterButtons.forEach((b,i)=>{b.classList.toggle("active",i===index);if(i===index)b.setAttribute("aria-current","true");else b.removeAttribute("aria-current");});
+  }
+  function seek(index){
+    if(switching||!Number.isInteger(index)||index<0||index>=times.length)return;
+    const target=times[index];
+    if(Number.isFinite(v.duration)){v.currentTime=Math.min(target,Math.max(0,v.duration-.05));activeChapter(target);}
+    else{wantedTime=target;if(failed)retryCurrent();else v.load();}
+  }
+  function render(){
+    const l=i18n[lang], dir=lang==="ar"?"rtl":"ltr"; document.documentElement.lang=lang;
+    document.title=l.title+" — "+(lang==="ar"?"عرض المشروع":"Project Demo");
+    for(const id of ["intro","chapters","language-info","player-footer"])$(id).dir=dir;
+    for(const [id,key] of Object.entries({title:"title",description:"description",quality:"quality","select-label":"selection",details:"details","chapters-title":"chapters",simulator:"simulator",portfolio:"portfolio"}))$(id).textContent=l[key];
+    $("player").setAttribute("aria-label",l.player); $("toggle").setAttribute("aria-label",l.selection); v.setAttribute("aria-label",l.player+" — "+l.details);
+    buttons.forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.lang===lang));b.disabled=switching;});
+    select.disabled=switching; list.replaceChildren();select.replaceChildren();
+    chapterButtons=times.map((t,index)=>{
+      const b=document.createElement("button");b.type="button";b.className="chapter";b.disabled=switching;
+      const time=document.createElement("span");time.className="time";time.dir="ltr";time.textContent=fmt(t);
+      const label=document.createElement("span");label.className="chapter-name";label.textContent=l.labels[index];b.append(time,label);
+      b.addEventListener("click",()=>seek(index));list.append(b);
+      const opt=document.createElement("option");opt.value=String(index);opt.textContent=fmt(t)+" · "+l.labels[index];select.append(opt);return b;
+    });
+    activeChapter();updateOverlay();
+  }
+  function updateURL(){try{const u=new URL(location.href);u.searchParams.set("lang",lang);history.replaceState(null,"",u);}catch{}}
+  function retryCurrent(){
+    failed=false;setStatus("loading");v.src=versions[lang];v.load();
+  }
+  function loadMetadata(src){
+    return new Promise((resolve,reject)=>{
+      let timer;
+      const clean=()=>{clearTimeout(timer);v.removeEventListener("loadedmetadata",onMeta);v.removeEventListener("error",onError);};
+      const onMeta=()=>{clean();resolve();};
+      const onError=()=>{clean();reject(new Error("Media unavailable"));};
+      v.addEventListener("loadedmetadata",onMeta,{once:true});v.addEventListener("error",onError,{once:true});timer=setTimeout(onError,20000);
+      v.src=src;v.load();
+    });
+  }
+  async function switchLanguage(next){
+    if(switching||!versions[next])return;
+    if(next===lang){if(failed)retryCurrent();return;}
+    const previous=lang,time=v.currentTime||0,playing=!v.paused&&!v.ended,rate=v.playbackRate,volume=v.volume,muted=v.muted;
+    switching=true;failed=false;wantedTime=null;v.pause();lang=next;render();setStatus("loading");
+    try{
+      await loadMetadata(versions[next]);
+      v.currentTime=Math.min(time,Math.max(0,v.duration-.05));v.playbackRate=rate;try{v.volume=volume;v.muted=muted;}catch{}
+      setStatus("ready");updateURL();
+      if(playing)try{await v.play();setStatus("playing");}catch{setStatus("retry");}
+    }catch{
+      lang=previous;failed=true;render();setStatus("error");
+      try{await loadMetadata(versions[previous]);v.currentTime=Math.min(time,Math.max(0,v.duration-.05));failed=false;setStatus("error");}catch{}
+    }finally{switching=false;render();}
+  }
+  select.addEventListener("change",()=>seek(Number(select.value)));
+  buttons.forEach(b=>b.addEventListener("click",()=>switchLanguage(b.dataset.lang)));
+  overlay.addEventListener("click",()=>{if(switching)return;if(failed)retryCurrent();if(v.ended)v.currentTime=0;v.play().catch(()=>{setStatus("retry");updateOverlay();});});
+  v.addEventListener("loadedmetadata",()=>{if(!switching){failed=false;if(wantedTime!==null){v.currentTime=Math.min(wantedTime,Math.max(0,v.duration-.05));wantedTime=null;}setStatus("ready");activeChapter();updateOverlay();}});
+  v.addEventListener("playing",()=>{if(!switching)setStatus("playing");updateOverlay();});
+  v.addEventListener("pause",()=>{if(!switching&&!failed)setStatus(v.currentTime>0?"paused":"ready");updateOverlay();});
+  v.addEventListener("ended",()=>{if(!switching)setStatus("ready");updateOverlay();});
+  v.addEventListener("play",updateOverlay);
+  v.addEventListener("timeupdate",()=>{if(!switching)activeChapter();});
+  v.addEventListener("seeked",()=>{if(!switching)activeChapter();});
+  v.addEventListener("error",()=>{if(!switching){failed=true;setStatus("error");updateOverlay();}});
+  render();setStatus("ready");v.src=versions[lang];
+})();
+</script>
 </body>
 </html>

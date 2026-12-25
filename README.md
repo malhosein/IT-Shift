@@ -34,14 +34,22 @@ The project focuses on the workflow, reasoning, communication, and technical fun
 
 Take a 54-second tour of IT Shift — from the virtual workstation and incoming support requests to incident troubleshooting, resolution, technical labs, and the bilingual experience.
 
-[![Watch the IT Shift project walkthrough](media/it-shift-demo-cover.jpg)](https://malhosein.github.io/it-shift/media/)
+<div align="center">
 
-[▶ **Watch the video walkthrough**](https://malhosein.github.io/it-shift/media/) · [🚀 **Launch the interactive simulator**](https://malhosein.github.io/it-shift/)
+<a href="https://malhosein.github.io/it-shift/media/?lang=ar"><img src="media/it-shift-demo-cover.jpg" alt="Watch the IT Shift project walkthrough" width="100%"></a>
 
-Arabic narration with English subtitles · Full HD (1080p) · [MP4 video file](media/it-shift-demo.mp4)
+<a href="https://malhosein.github.io/it-shift/media/?lang=ar"><img src="media/watch-ar.png" alt="Arabic audio · English subtitles" width="245"></a>
+<a href="https://malhosein.github.io/it-shift/media/?lang=en"><img src="media/watch-en.png" alt="English audio · Arabic subtitles" width="245"></a>
+
+**Full HD (1080p) · 54 seconds · Bilingual audio and translated subtitles**
+
+[🚀 Launch the interactive simulator](https://malhosein.github.io/it-shift/)
+
+</div>
 
 *Original walkthrough slides appear throughout this README. Select a preview to view it at full resolution (1920 × 1080).*
 
+---
 
 ## 🧭 Explore the Project
 
