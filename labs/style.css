@@ -12,3 +12,38 @@ html[lang=en] .gamehead h1{line-height:1.25}.missionpanel{overflow-wrap:anywhere
 html[lang=ar] .art .tag{left:auto;right:12px}
 @media(max-width:360px){header{padding-inline:8px}.brand b{font-size:17px}.logo{width:29px;height:29px}.brand{gap:5px}.topstats{gap:4px}.languagebtn{font-size:13px;padding:6px 7px}.topstats .xp{font-size:12px;padding:6px}.iconbtn{font-size:17px;padding:4px 7px}}
 .embedded #languageToggle{display:none}.embedded header{position:sticky}
+
+/* Embedded and standalone labs: adapt to the available frame width. */
+html,body{min-width:0;max-width:100%;overflow-x:hidden}
+body{min-height:100vh;min-height:100dvh;overscroll-behavior-y:contain}
+.shell,main,.hero,.hero>div,.heroart,.stats,.stat,.stat>div,.cards,.mission,.missionbody,.gamegrid,.workbench,.missionpanel,.workspace,.board,.slots,.rack,.rackunit,.term-box,.termbox{min-width:0;max-width:100%}
+.shell{grid-template-columns:235px minmax(0,1fr)}
+.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stat small,.step,.mission h3,.mission p,.gamehead h1,.result p,.hud span,.racktitle,.route,.mail p,.mail h3{overflow-wrap:anywhere}
+.racktitle,.benchhead,.sectionhead,.gamehead{flex-wrap:wrap}.racktitle>*,.benchhead>*{min-width:0}
+.monitor,.switchmini,.screenmini,.rammini,.mailmini{max-width:100%}.code-line{white-space:normal;overflow-wrap:anywhere}
+.portgrid{grid-template-columns:repeat(6,minmax(0,1fr))}.port{min-width:0;min-height:42px}.port label{max-width:100%;overflow-wrap:anywhere}
+.board{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.slots{grid-template-columns:repeat(4,minmax(0,1fr))}.slot{min-width:0}
+.terminal,.route{overflow-wrap:anywhere;white-space:pre-wrap}.tools>*{max-width:100%}.termbox input{font-size:16px}.termbox button{flex:none;white-space:normal}
+#toast{max-width:calc(100% - 24px);left:12px;bottom:12px;overflow-wrap:anywhere}
+@media(max-width:1200px){.gamegrid{grid-template-columns:minmax(0,1fr)}.missionpanel{order:-1}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px}.shell{grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:900px){
+ .shell{display:block}aside{display:none}header{height:auto;min-height:60px;padding:8px 12px;gap:8px;flex-wrap:wrap}.topstats{min-width:0;gap:5px}.pill{display:none}.brand{min-width:0}.brand small{display:none}
+ main{padding:clamp(12px,2.8vw,24px)}.hero{padding:clamp(15px,3vw,23px)}.hero h1,html[lang=en] .hero h1{font-size:clamp(25px,4vw,34px)}.heroart{min-width:0}.staticon{flex:none}.mission p{min-height:0}
+ .workspace{padding:clamp(10px,2vw,16px)}.gamehead h1{font-size:clamp(22px,3.5vw,28px)}.missionpanel{padding:14px}.result{padding:clamp(16px,3vw,30px)}
+}
+@media(max-width:600px){
+ .hero{display:block}.heroart{height:145px;margin-top:12px}.cards{grid-template-columns:minmax(0,1fr)}.stats{gap:7px;margin-block:14px 22px}.stat{padding:10px 7px;gap:5px}.stat b{font-size:20px}.stat small{font-size:11px}.staticon{display:none}
+ .sectionhead{align-items:start}.sectionhead .secondary{max-width:100%}.gamehead{gap:8px}.hud{gap:5px}.hud span{font-size:12px;padding:6px 8px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.step{font-size:12px;min-width:0}.feedback{padding:10px}
+ .rack{padding:8px}.rackunit{padding:8px}.portgrid{gap:4px}.port{padding:4px 1px;font-size:11px}.port .portjack{height:24px}.board{padding:12px;gap:12px}.slot{height:75px;border-width:2px}.cpu{height:75px}.components{gap:6px}.component{flex:1 1 95px;min-width:0;font-size:12px}
+ .mail h3{padding:12px;font-size:18px}.mail p{margin:10px 12px}.mail .inspect{margin:5px 10px;width:calc(100% - 20px);min-height:44px}.result .rewards{flex-wrap:wrap}.termbox{gap:6px}
+}
+@media(max-width:390px){
+ header{padding:7px 8px;gap:6px}.brand{gap:5px}.brand b{font-size:19px}.topstats{gap:4px}.logo{width:29px;height:29px;font-size:22px}.languagebtn{padding:7px 6px;font-size:12px}.topstats .xp{padding:6px;font-size:12px}
+ .board{grid-template-columns:minmax(0,1fr)}.slots{gap:8px}.cpu{height:65px}.slot{height:70px}.pcie{grid-column:1/-1}.portgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .stat small{font-size:10px}.stat b{font-size:19px}.stat{padding:9px 6px}.terminal{padding:10px;font-size:12px}.herochip{font-size:11px;padding:7px 9px}
+}
+@media(pointer:coarse){.primary,.secondary,.mission button,.component,.inspect,.suggestions button,.port,.slot,.iconbtn,.languagebtn{min-height:44px}.mission:hover{transform:none}.termbox input{font-size:16px}}
+@media(max-height:500px) and (orientation:landscape){header{position:relative;min-height:46px;padding-block:5px}.heroart{height:135px}.workspace{min-height:240px}}
+@media(prefers-reduced-motion:reduce){.mission,.bar div,#toast{transition:none}}

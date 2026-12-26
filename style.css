@@ -17,3 +17,83 @@
 .developer-links a:focus-visible{outline:2px solid #9cebd8;outline-offset:3px}
 [dir="rtl"] .developer-identity small{letter-spacing:0}
 @media(max-width:560px){.developer-credit{padding:14px;gap:12px}.developer-links{width:100%}.developer-links a{flex:1}}
+
+/* Responsive workstation: viewport-safe windows, touch controls and flexible app layouts. */
+:root{--topbar-h:65px;--dock-h:70px;--side-pad:16px;--usable-h:100vh;--usable-top:0px;--safe-bottom:env(safe-area-inset-bottom,0px);--safe-top:env(safe-area-inset-top,0px);--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px)}
+@supports(height:100dvh){:root{--usable-h:100dvh}}
+html,body{width:100%;max-width:100%;overscroll-behavior:none}
+#desktop{height:var(--usable-h);padding-bottom:calc(var(--dock-h) + var(--safe-bottom) + 18px);scroll-padding-bottom:calc(var(--dock-h) + 18px);overscroll-behavior-y:contain;overflow-x:hidden}
+.topbar{height:calc(var(--topbar-h) + var(--safe-top));padding-top:var(--safe-top);padding-left:max(16px,var(--safe-left));padding-right:max(16px,var(--safe-right))}
+.desktopbody{min-width:0;padding-left:max(clamp(16px,4vw,55px),var(--safe-left));padding-right:max(clamp(16px,4vw,55px),var(--safe-right))}
+.desktop-left,.desktop-right,.widget,.metric,.activity>div,.developer-credit,.developer-links{min-width:0}
+.welcome h1,.welcome p,.shortcut>span:last-child,.widget h2,.metric small,.developer-identity,.notice{overflow-wrap:anywhere}
+.metricrow{grid-template-columns:repeat(2,minmax(0,1fr))}
+.activity small{max-width:100%}.activity i{flex:none}.activity>div{flex:1}
+.dock{bottom:max(9px,var(--safe-bottom));z-index:2147483000;max-width:calc(100% - max(12px,var(--safe-left)) - max(12px,var(--safe-right)))}
+#notifications{z-index:2147483001;bottom:calc(var(--dock-h) + var(--safe-bottom) + 8px);max-width:calc(100% - 20px)}
+.window{max-width:calc(100% - 16px);max-height:max(150px,calc(var(--usable-h) - var(--topbar-h) - var(--dock-h) - var(--safe-top) - var(--safe-bottom) - 12px));min-width:min(360px,calc(100vw - 16px));min-height:0}
+.window.maximized{left:max(8px,var(--safe-left))!important;right:max(8px,var(--safe-right))!important;top:calc(var(--usable-top) + var(--topbar-h) + var(--safe-top) + 5px)!important;width:auto!important;height:calc(var(--usable-h) - var(--topbar-h) - var(--safe-top) - var(--dock-h) - var(--safe-bottom) - 10px)!important}
+.winlabel{min-width:0;overflow:hidden}.wintext{min-width:0;overflow:hidden;text-overflow:ellipsis}.winbuttons{flex:none}
+.wincontent{min-width:0;container-type:inline-size;overscroll-behavior:contain;overflow-x:hidden}
+.wincontent iframe{max-width:100%;min-height:0}
+.chatlayout,.mailgrid{min-width:0}.chatmain,.chatlog,.mailread,.mailmeta{min-width:0;overflow-wrap:anywhere}.chatlog{min-height:0;overscroll-behavior:contain}.chatcompose{flex:none}.chatcompose form,.browserNav form,.termapp form{min-width:0}.chatcompose .field,.browserNav .field,.termapp input{flex:1;min-width:0}
+.conversationhead{min-width:0;flex:none}.conversationhead>div{min-width:0;overflow-wrap:anywhere}.conversationhead .appbtn{flex:none;max-width:100%;white-space:normal}.appheader{min-width:0;flex-wrap:wrap}.appheader>div{min-width:0;overflow-wrap:anywhere}
+.browser-body,.browser-grid,.browser-card,.statusrow{min-width:0;overflow-wrap:anywhere}.statusrow{flex-wrap:wrap}.browserTabs{overscroll-behavior-x:contain}.btab{flex:none}.termapp pre{min-height:0}.notesapp textarea{min-width:0}.developer-links a{min-height:42px;text-align:center}
+@media(max-width:900px),(max-height:540px){
+ :root{--topbar-h:58px;--dock-h:60px}
+ .topbar{padding-left:max(12px,var(--safe-left));padding-right:max(12px,var(--safe-right))}
+ .window,.window.maximized{inset:auto!important;left:0!important;right:0!important;top:calc(var(--usable-top) + var(--topbar-h) + var(--safe-top))!important;width:100%!important;height:max(130px,calc(var(--usable-h) - var(--topbar-h) - var(--safe-top) - var(--dock-h) - var(--safe-bottom)))!important;min-width:0;min-height:0;max-width:none;max-height:none;border-radius:0;resize:none}
+ .window .winbar{height:42px;cursor:default;padding-inline:max(8px,var(--safe-left)) max(8px,var(--safe-right))}
+ .winbuttons .max{display:none}.winbuttons button{width:40px;height:36px}
+ .wincontent{padding-left:var(--safe-left);padding-right:var(--safe-right)}
+ .dock{bottom:max(5px,var(--safe-bottom))}
+}
+@media(max-width:780px){
+ .desktopbody{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px;padding-bottom:18px}
+ .desktop-right{margin-top:0}.welcome{padding:clamp(15px,4vw,24px)}.welcome h1{font-size:clamp(25px,6vw,36px);letter-spacing:-.5px}.welcome p{font-size:14px}
+ .appgrid{grid-template-columns:repeat(auto-fit,minmax(min(90px,100%),1fr));gap:8px}.shortcut{min-height:104px;padding:10px 6px;font-size:12px;min-width:0}
+ .welcome-actions button{flex:1 1 130px;min-height:44px}
+ .shift-controls button{flex:1 1 125px;min-width:0;min-height:44px}
+ .dock{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;width:min(440px,calc(100% - max(8px,var(--safe-left)) - max(8px,var(--safe-right))));padding:5px 6px;max-width:none}
+ .dock .divider{display:none}.dock button{width:100%;min-width:0;height:44px;display:grid;place-items:center;padding:1px}.dock .appicon{width:100%;max-width:37px;height:36px;font-size:18px}.dock .desktopBtn{width:100%;height:44px;font-size:17px}.dock .unread{right:0;inset-inline-end:0;top:-1px}
+ .dock .openapp::after{bottom:1px}.topactions{gap:6px}.lang{min-height:40px}
+ .notification{max-width:100%;padding:10px}.developer-credit{padding:14px}
+}
+@media(max-width:380px){
+ .desktopbody{padding-inline:12px}.appgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.dock{gap:2px;padding:4px}.dock .appicon{height:32px;font-size:16px;border-radius:8px}.clock{display:none}
+ .widget{padding:12px}.metric{padding:10px}.developer-links a{padding:9px 8px}
+}
+@media(max-width:300px){.appgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.dock .appicon{height:28px;font-size:14px}.dock .unread{min-width:13px;height:13px;font-size:9px}.developer-links a{flex:1 1 100%}}
+/* The window may be small even on a wide desktop. */
+@container (max-width:640px){
+ .chatlayout,.mailgrid{display:block;height:100%}.chatside,.maillist{display:none}.chatmain,.mailread{height:100%}
+ .chatlayout.showlist .chatside,.mailgrid.showlist .maillist{display:block;height:100%}
+ .chatlayout.showlist .chatmain,.mailgrid.showlist .mailread{display:none}
+ .mobileContactBack{display:inline-flex;align-items:center;min-height:38px;background:#e4eefa;color:#38577f;border-radius:6px;padding:6px 8px;font-size:12px}
+ .conversationhead{padding:8px;gap:6px;flex-wrap:wrap}.conversationhead .avatar{width:32px;height:32px}.conversationhead>div{flex:1 1 90px}.conversationhead strong,.conversationhead b{font-size:13px}.conversationhead small{font-size:11px}
+ .chatlog{padding:10px}.chatcompose{padding:8px}.chatbubble{max-width:92%;font-size:13px}.chatcompose .send{padding:9px 11px;min-height:42px}
+ .quick{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 0 4px;margin-bottom:4px}.quick button{flex:none;white-space:nowrap;min-height:32px}
+ .mailread{padding:12px}.mailread h2{font-size:21px}.mailbody{margin:12px 0}.mailitem,.contact{min-height:54px}
+ .browser-grid{grid-template-columns:minmax(0,1fr)}.browser-body{padding:12px}.intranet-banner{padding:15px}.intranet-banner h2{font-size:22px}.browserNav{gap:4px;padding:6px}.browserNav button{min-width:28px;height:38px}.browserNav form .field{font-size:16px}
+ .termapp{padding:10px}.termapp pre{font-size:12px}.termapp input{font-size:16px}.notesapp textarea,.field{font-size:16px}
+}
+@media(max-width:720px){
+ .chatlog{min-height:0}.conversationhead{padding:8px;gap:6px;flex-wrap:wrap}.conversationhead>div{min-width:0;flex:1 1 90px}.quick{flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}.quick button{flex:none;white-space:nowrap}.field,.browserNav form .field,.termapp input{font-size:16px}
+}
+@media (pointer:coarse){.shortcut:hover{transform:none}.dock button:hover{filter:none}.btn,.btn2,.contact,.mailitem,.send,.appbtn,.developer-links a{min-height:44px}.field,.termapp input,.browserNav form .field{font-size:16px}}
+@media(max-height:480px) and (orientation:landscape){
+ :root{--topbar-h:42px;--dock-h:48px}
+ .topbar .mark{width:28px;height:28px;line-height:28px}.topbar .brand small,.topbar .status{display:none}.topbar .lang{min-height:32px;padding:5px 9px}
+ .dock{padding-block:3px}.dock button,.dock .desktopBtn{height:37px}.dock .appicon{height:31px;width:31px}
+ .window .winbar{height:34px}.winbuttons button{height:30px}.chatcompose{padding-block:5px}.quick{margin-bottom:3px}.typing{min-height:0;margin:0}
+}
+html.keyboard-open{--dock-h:0px}
+html.keyboard-open .dock,html.keyboard-open #notifications{display:none}
+html.keyboard-open .window,html.keyboard-open .window.maximized{top:var(--usable-top)!important;height:var(--usable-h)!important;left:0!important;right:0!important;width:100%!important;max-height:none!important;max-width:none!important}
+html.keyboard-open .chatcompose .quick{display:none}
+@media(prefers-reduced-motion:reduce){.shortcut,.window,.notification{transition:none!important}}
+@media(max-width:900px) and (orientation:portrait){
+ .desktopbody{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.desktop-right{margin-top:0}
+}
+@media(min-width:601px) and (max-width:900px){.appgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:301px) and (max-width:600px){.appgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
